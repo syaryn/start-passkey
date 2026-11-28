@@ -5,10 +5,13 @@
   "categories": [
     "payments"
   ],
-  "verifiedOn": "2026-11-01",
-  "verifiedUrl": "https://www.aeon.co.jp/security/riskbase/",
+  "verifiedOn": "2026-11-28",
+  "verifiedUrl": "https://www.aeon.co.jp/security/passkey/",
   "url": "https://www.aeon.co.jp/",
-  "notes": "暮らしのマネーサイトへのログイン時、普段と異なる環境と判断された場合に登録メールアドレス宛の6桁ワンタイムパスワード認証が必要（リスクベース）。AEON Payアプリの生体認証ログインは端末内の簡易ログインでパスキーではない。「ワンタイム」アプリは3Dセキュア用。2026年4月にイオンスクエアメンバーIDはAEON Pay IDへ名称変更",
-  "recommendation": "code",
-  "documentationUrl": "https://faq.aeon.co.jp/faq/show/170?site_domain=default"
+  "notes": "2026年11月16日から、AEON Payアプリと暮らしのマネーサイトへのログインでパスキー認証（FIDO2）に対応。登録にはAEON Payアプリとマイナンバーカード（署名用電子証明書の暗証番号）が必要。3Dセキュア認証にもパスキーを利用できる。暮らしのマネーサイトでは、普段と異なる環境と判断された場合に登録メールアドレス宛の6桁ワンタイムパスワード認証が求められる場合がある（リスクベース）。2026年4月にイオンスクエアメンバーIDはAEON Pay IDへ名称変更",
+  "recommendation": "passkey",
+  "documentationUrl": "https://www.aeon.co.jp/security/passkey/",
+  "passkey": {
+    "passwordless": "allowed"
+  }
 }
