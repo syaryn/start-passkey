@@ -5,10 +5,13 @@
   "categories": [
     "investing"
   ],
-  "verifiedOn": "2026-11-01",
-  "verifiedUrl": "https://www.central-tanshifx.com/newsrelease/2026/0914-log.html",
+  "verifiedOn": "2026-12-12",
+  "verifiedUrl": "https://www.central-tanshifx.com/newsrelease/2026/1030-psk.html",
   "url": "https://www.central-tanshifx.com/",
-  "notes": "ログイン追加認証（Google Authenticator等の認証アプリ、または登録メールアドレス宛の認証コードから選択）を2026年6月27日に導入し、2026年10月17日から必須化（未設定では取引ツールにログイン不可）。導入に伴い従来のSMSによる二要素認証は利用不可となった。パスキー認証は2026年11月28日導入予定で、確認日（2026-11-01）時点では未提供のため authenticator 区分とした",
-  "recommendation": "authenticator",
-  "documentationUrl": "https://www.central-tanshifx.com/support/faq/com-login/login02.html"
+  "notes": "パスキー認証を2026年11月28日にマイページ・PCWebTraderへ導入し、12月5日にスマホアプリ・クイックチャート・トレードプラスへ拡大、12月12日に全顧客へ必須化した。パスキーでログインする場合はユーザーID・パスワードの入力とログイン追加認証が不要になる。必須化後はログイン追加認証（認証アプリまたはメールで届く認証コード）では取引ツールにログインできず、パスキー未設定の場合は取引・出金等の一部機能が制限される。パスワードは、新しい端末でパスキーを登録する場合などに必要。パスキーは1口座あたり最大10個まで登録できる",
+  "recommendation": "passkey",
+  "documentationUrl": "https://www.central-tanshifx.com/topics/passkey/",
+  "passkey": {
+    "passwordless": "required"
+  }
 }
